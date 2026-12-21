@@ -18,3 +18,5 @@
 }
 @media(max-width:380px){.gallery{grid-template-columns:1fr}.detail-page .detail-nav a{font-size:.82rem}.title-row{gap:12px}.title-row .app-icon{width:54px;height:54px}}
 @media(prefers-color-scheme:dark){.detail-grid article{background:#252129}.download{background:linear-gradient(135deg,#392c42,#253049)}.abstract-panel{background:radial-gradient(circle at 80% 15%,#704d91,transparent 36%),linear-gradient(145deg,#151219,#352641)}}@media(prefers-reduced-motion:reduce){.detail-page *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Wide brand artwork should keep its native ratio on narrow screens. */
+@media(max-width:800px){.hero-art.parcel-hero-art{aspect-ratio:16/9;object-fit:cover;background:#171c1a}}
