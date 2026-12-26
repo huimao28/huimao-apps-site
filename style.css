@@ -109,6 +109,9 @@
     --tint-ghost: linear-gradient(155deg, #eceef1 0%, var(--md-surface-low-light) 70%);
     --tint-car: linear-gradient(155deg, #f6efe4 0%, var(--md-surface-low-light) 70%);
     --tint-wechat: linear-gradient(155deg, #e5f3ec 0%, var(--md-surface-low-light) 70%);
+    --tint-qq: linear-gradient(155deg, #e5eff9 0%, var(--md-surface-low-light) 70%);
+    --tint-rednote: linear-gradient(155deg, #fae9ec 0%, var(--md-surface-low-light) 70%);
+    --tint-douyin: linear-gradient(155deg, #e6f4f6 0%, var(--md-surface-low-light) 70%);
     --tint-parcel: linear-gradient(155deg, #e3f2ec 0%, var(--md-surface-low-light) 70%);
     --tint-invoice: linear-gradient(155deg, #eeede9 0%, var(--md-surface-low-light) 70%);
 
@@ -196,6 +199,9 @@
       --tint-ghost: linear-gradient(155deg, #1e2124 0%, var(--md-surface-low-dark) 72%);
       --tint-car: linear-gradient(155deg, #262219 0%, var(--md-surface-low-dark) 72%);
       --tint-wechat: linear-gradient(155deg, #162620 0%, var(--md-surface-low-dark) 72%);
+      --tint-qq: linear-gradient(155deg, #172330 0%, var(--md-surface-low-dark) 72%);
+      --tint-rednote: linear-gradient(155deg, #2b1a1f 0%, var(--md-surface-low-dark) 72%);
+      --tint-douyin: linear-gradient(155deg, #16272a 0%, var(--md-surface-low-dark) 72%);
       --tint-parcel: linear-gradient(155deg, #152721 0%, var(--md-surface-low-dark) 72%);
       --tint-invoice: linear-gradient(155deg, #21221e 0%, var(--md-surface-low-dark) 72%);
       --contrast-surface: #172823;
@@ -239,6 +245,9 @@
     --tint-ghost: linear-gradient(155deg, #1e2124 0%, var(--md-surface-low-dark) 72%);
     --tint-car: linear-gradient(155deg, #262219 0%, var(--md-surface-low-dark) 72%);
     --tint-wechat: linear-gradient(155deg, #162620 0%, var(--md-surface-low-dark) 72%);
+    --tint-qq: linear-gradient(155deg, #172330 0%, var(--md-surface-low-dark) 72%);
+    --tint-rednote: linear-gradient(155deg, #2b1a1f 0%, var(--md-surface-low-dark) 72%);
+    --tint-douyin: linear-gradient(155deg, #16272a 0%, var(--md-surface-low-dark) 72%);
     --tint-parcel: linear-gradient(155deg, #152721 0%, var(--md-surface-low-dark) 72%);
     --tint-invoice: linear-gradient(155deg, #21221e 0%, var(--md-surface-low-dark) 72%);
     --contrast-surface: #172823;
@@ -982,6 +991,9 @@
     margin-bottom: 6px;
     border-radius: var(--radius-xl) var(--radius-xl) 14px 14px;
   }
+  .product.qq { background: var(--tint-qq); }
+  .product.rednote { background: var(--tint-rednote); }
+  .product.douyin { background: var(--tint-douyin); }
   .product.parcel { background: var(--tint-parcel); }
   .product.invoice-vault { background: var(--tint-invoice); overflow: hidden; }
 
@@ -1882,6 +1894,9 @@
   .center .card.ghost { background: var(--tint-ghost); }
   .center .card.car { background: var(--tint-car); }
   .center .card.wechat { background: var(--tint-wechat); }
+  .center .card.qq { background: var(--tint-qq); }
+  .center .card.rednote { background: var(--tint-rednote); }
+  .center .card.douyin { background: var(--tint-douyin); }
   .center .card.parcel { background: var(--tint-parcel); }
   .center .card.invoice-vault { background: var(--tint-invoice); }
 
